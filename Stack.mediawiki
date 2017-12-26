@@ -1,0 +1,69 @@
+/**
+ * Created by Vijay Kandala
+ *
+ * Stack - LIFO
+ *
+ * For Tracking Purpose will be using Top
+ *
+ */
+public class Stack {
+
+    int top;
+    int[] stackArray;
+
+    public Stack(){
+        stackArray = new int[5];
+        top = -1;
+    }
+
+    //Insert the elemet
+    private void push(int key){
+        stackArray[++top] = key;
+    }
+
+    //Delete the top element
+    private void pop(){
+        int removedElement = stackArray[top--];
+        System.out.println("Removed element is " + removedElement);
+
+    }
+
+    //Display all the elements
+    private void display(){
+        for(int i=0;i<=top;i++){
+            System.out.println(stackArray[i]);
+        }
+    }
+
+    public static void main(String args[]){
+        Stack element = new Stack();
+        element.push(10);
+        element.push(20);
+        element.push(30);
+        element.push(40);
+        element.push(50);
+        element.display();
+        element.pop();
+        element.display();
+        element.pop();
+        element.display();
+
+    }
+}
+
+Output : 
+
+10
+20
+30
+40
+50
+Removed element is 50
+10
+20
+30
+40
+Removed element is 40
+10
+20
+30
