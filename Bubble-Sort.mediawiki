@@ -1,0 +1,31 @@
+/**
+ * Created by Vijay Kandala
+ */
+public class BubbleSort {
+
+    public static void main(String args[]){
+        int[] list = new int[]{98,5,34,66,11};
+        bubbleSort(list);
+        for(int element : list){
+            System.out.println(element);
+        }
+    }
+
+    private static void bubbleSort(int[] list){
+        for(int outer = 0 ; outer < list.length ; outer++){
+            for(int innner = 0; innner < list.length - outer - 1; innner ++){
+                if(list[innner] > list[innner+1]){
+                    int temp = list[innner+1];
+                    list[innner + 1] = list[innner];
+                    list[innner] = temp;
+                }
+            }
+        }
+    }
+}
+
+5
+11
+34
+66
+98
