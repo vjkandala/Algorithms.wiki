@@ -67,3 +67,5 @@ Removed element is 40
 10
 20
 30
+
+https://www.geeksforgeeks.org/stack-data-structure-introduction-program/
