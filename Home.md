@@ -12,4 +12,10 @@
 * * * Time Complexity - How much time it took
 * * * Space Complexity - How much memory it took
 
+* Asymptotic Analysis of an Algorithm : 
+* * It helps in evaluating performance of an algorithm in terms of input size and its increases
+* * Its helps in determine how much time and space taken by the algorithm increases based on the input 
+
+
+
 
