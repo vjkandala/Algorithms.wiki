@@ -17,7 +17,14 @@
 * * Its helps in determine how much time and space taken by the algorithm increases based on the input 
 * * * Base Case - Min Input 
 * * * Avg Case - Between Min and Max Input
-* * * Worst Case - Max Input 
+* * * Worst Case - Max Input
+
+Types of Asymptotic Notation :
+
+* Omega Notation - Lower Bound of an algorithm's running time, Min time to run the algorithm - Best case
+* Big O Notation - Upper bound of an algorithm's running time, Max time to run the algorithm - Worst Case
+* Theta Notation - express both upper and lower bound of an algorithm's running time - Avg Case
+ 
 
 
 
