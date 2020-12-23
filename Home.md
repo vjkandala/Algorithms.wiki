@@ -2,6 +2,6 @@
 
 * Types of Data Structure : 
 
-> Linear : oraganise the data in sequential manner ex : Array, Queue, LinkedList, stack
-> Non - Linear : Graph, Tree
+1. Linear : oraganise the data in sequential manner ex : Array, Queue, LinkedList, stack
+2. Non - Linear : Graph, Tree
 
