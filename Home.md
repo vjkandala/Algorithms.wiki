@@ -1,1 +1,7 @@
-Welcome to the Algorithms wiki!
+* Data Structures - Organise the data so that we can perform wide varity of operations.
+
+* Types of Data Structure : 
+
+> Linear : oraganise the data in sequential manner ex : Array, Queue, LinkedList, stack
+> Non - Linear : Graph, Tree
+
